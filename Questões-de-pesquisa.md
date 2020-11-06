@@ -6,7 +6,7 @@
 
 3. Quais são as linguagens utilizadas nos projetos analisados?
 
-4. Quais são os tipos dos projetos analisados?
+4. Quais são as categorias dos projetos analisados?
 
 5. Os projetos possuem documentação? Se sim, qual é o escopo definido?
 
