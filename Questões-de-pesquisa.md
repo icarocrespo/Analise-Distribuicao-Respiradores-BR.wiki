@@ -1,15 +1,17 @@
-### Qual foi o estado/país com a maior quantidade de respiradores?
+## Questões para a análise da Distribuição de Respiradores (Ministério da Saúde - MS)
 
-### Quais foram os fornecedores que mais disponibilizaram respiradores?
+1) Qual foi o estado/país com a maior quantidade de respiradores?
 
-### Quais foram os estados/países que mais receberam respiradores?
+2) Quais foram os fornecedores que mais disponibilizaram respiradores?
 
-### Quais foram os destinatários que mais receberam respiradores?
+3) Quais foram os estados/países que mais receberam respiradores?
 
-### Quais foram os estados/países que mais gastaram em respiradores?
+4) Quais foram os destinatários que mais receberam respiradores?
 
-### Qual foi o gasto mensal em respiradores por todos os estados/países?
+5) Quais foram os estados/países que mais gastaram em respiradores?
 
-### Qual foi o gasto mensal em respiradores no estado do Rio Grande do Sul?
+6) Qual foi o gasto mensal em respiradores por todos os estados/países?
 
-### Qual foi a quantidade de respiradores por destinatário no estado do Rio Grande do Sul?
+7) Qual foi o gasto mensal em respiradores no estado do Rio Grande do Sul?
+
+8) Qual foi a quantidade de respiradores por destinatário no estado do Rio Grande do Sul?
