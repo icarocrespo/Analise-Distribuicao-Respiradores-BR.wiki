@@ -4,7 +4,7 @@
 
 2) Quais foram os fornecedores que mais disponibilizaram respiradores?
 
-3) Quais foram os destinatários que mais receberam respiradores?
+3) Qual é a demanda dos tipos de respiradores das cidades do Rio Grande Sul?
 
 4) Quais foram os estados que mais gastaram em respiradores?
 
