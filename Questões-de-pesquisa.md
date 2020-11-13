@@ -8,8 +8,8 @@
 
 ### Quais foram os estados/países que mais gastaram em respiradores?
 
-### Quanto foi gasto mensal em respiradores por todos os estados/países?
+### Qual foi o gasto mensal em respiradores por todos os estados/países?
 
-### Quanto foi gasto mensal em respiradores no estado do Rio Grande do Sul?
+### Qual foi o gasto mensal em respiradores no estado do Rio Grande do Sul?
 
 ### Qual foi a quantidade de respiradores por destinatário no estado do Rio Grande do Sul?
