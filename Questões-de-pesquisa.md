@@ -13,3 +13,7 @@
 6) Qual foi o gasto mensal em respiradores no estado do Rio Grande do Sul?
 
 7) Qual foi a quantidade de respiradores por destinatário no estado do Rio Grande do Sul?
+
+8) Quantos respiradores o município de Alegrete/RS recebeu em relação à capital do Estado?
+
+9) Qual foi a demanda mensal de respirados do município de Alegrete/RS?
