@@ -1,6 +1,21 @@
 # Carregamento de dados
 Nessa etapa inicial as bibliotecas foram importadas e o _dataset_ carregado utilizando Pandas.
 
+#### Dicionário de dados:
+| Dado       | Descrição                                                                                                     |
+|------------------------|---------------------------------------------------------------------------------------------------------------|
+| Data                    | Data de solicitação de entrega à distribuidora                                   |
+| Fornecedor          |  Nome da empresa fornecedora dos equipamentos                                                                    |
+| Destino            | Estado de destino do respirador                                                       |
+| Estado/Municipio               | tipo de unidade da federação que será o destino da entrega                                                                   |
+| Tipo                     | Tipo do equipamento                                                                 |
+| Quantidade                     | Unidades entregues                                |
+| Valor             | Valor total da entrega em real                                                                  |
+| Destinatario       | Entidade que recebeu o bem          |
+| UF         |  UF de entrega                                 |
+| Data de Entrega | Data de entrega no destinatário |
+
+
 # Limpeza e Normalização
 ### O processo de limpeza e normalização seguiu os seguintes passos:
 
