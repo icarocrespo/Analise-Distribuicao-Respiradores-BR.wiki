@@ -17,6 +17,7 @@ Nessa etapa inicial as bibliotecas foram importadas e o _dataset_ carregado util
 6) Conversão da tipagem da coluna VALOR
 
 # Formulação de Questões de Pesquisa
+As questões foram formuladas através de uma análise inicial realizada na base de dados, tais perguntas foram refinadas no decorrer do trabalho. No total foram desenvolvidas 8 questões afim de explorar os dados, disponibilizadas [aqui.](https://github.com/icarocrespo/Analise-Distribuicao-Respiradores-BR/wiki/Quest%C3%B5es-de-pesquisa)
 
 # Análise de Dados
-
+No intuito de expor os resultados da análise de dados, foram gerados gráficos utilizando a biblioteca Matplotlib, foram desenvolvidos um total de 12 gráficos. 
